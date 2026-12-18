@@ -1,0 +1,2 @@
+database/backups/*.sql
+config/share_secret.php

@@ -1,0 +1,16 @@
+Banam Khata (MDMS) v13.7 Stage B (B0 + B1) - COMPLETE package (code + your config + database)
+
+This ZIP includes your own v13.6 config/database.php and config/share_secret.php (unchanged)
+and database/mdms_db_v13.7_B0_B1.sql = your frozen v13.6 database with remediation_v20.sql ALREADY applied.
+
+1. Back up: rename C:\xampp\htdocs\MDMS to MDMS_old, and export your current mdms_db in phpMyAdmin.
+2. Extract this ZIP into C:\xampp\htdocs  ->  you get C:\xampp\htdocs\MDMS
+3. phpMyAdmin: drop (or rename) the old mdms_db, then Import -> MDMS\database\mdms_db_v13.7_B0_B1.sql -> Go
+   (the file creates mdms_db itself). Command line alternative:
+   C:\xampp\mysql\bin\mysql.exe -u root < C:\xampp\htdocs\MDMS\database\mdms_db_v13.7_B0_B1.sql
+4. Do NOT also run remediation_v20.sql (already applied; running it again is harmless anyway).
+5. Open http://localhost/MDMS , log out and back in.
+
+KEEP your current database instead (it has newer data than the frozen dump)?
+   Skip step 3 and run only MDMS\database\remediation_v20.sql on your existing mdms_db.
+If your MySQL password / DB name differ from root / (empty) / mdms_db, copy your own config\database.php in.

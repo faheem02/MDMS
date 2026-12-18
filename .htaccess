@@ -1,0 +1,19 @@
+# Fix SEC-01: never serve dumps, migrations, notes or tooling over HTTP
+Options -Indexes
+
+# Block raw SQL dumps/migrations, markdown notes (incl. convo.md), text, docs and archives
+<FilesMatch "\.(sql|md|txt|pdf|yaml|yml|log|bak|zip|ini|env)$">
+    Require all denied
+</FilesMatch>
+
+# Partial templates (e.g. modules/accounting/_party_statement.php) are include-only
+<FilesMatch "^_.*\.php$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^(convo\.md|\.htaccess)$">
+    Require all denied
+</FilesMatch>
+
+# Block whole folders that contain schema/migration files or tooling
+RedirectMatch 403 (?i)^/(.*/)?(schema|database|\.continue|\.git|regression_suite|tests)(/.*)?$

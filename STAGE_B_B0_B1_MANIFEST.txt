@@ -1,0 +1,39 @@
+Banam Khata (MDMS) v13.7 Stage B — B0 (package reshape + requires_flag cascade) + B1 (warehouse valuation, transfer note, delivery gate passes)
+Base: v13.6 frozen (MDMS96.zip + mdms_db (96).sql). Generated: 2026-12-18 15:11 PKT
+Private config (config/database.php, config/share_secret.php, config/app.php) is NOT in either ZIP.
+After extracting, import database/remediation_v20.sql once (idempotent — safe to re-run).
+
+MODIFIED (21)
+  M  8048a086b99f80cf05cb741af0400974fd1e70976e4dfb3bcd6948a1c222a69e  MDMS/admin/company_modules.php
+  M  5ea88a796ebbb3e0a176c0cdae63a1a4ebb5d3cfd9cb1a5e34c98c13e22d04ea  MDMS/admin/company_modules_save.php
+  M  9dafc78dc634c15a20567ce9734e45fc5c0f2c6685aca7e1963bd3e9eac4d2b9  MDMS/includes/access_map.php
+  M  70cfd683cd45ee5be07a07e1f21a56589d6b2cb25797a2184b7ff191626085d3  MDMS/includes/functions.php
+  M  fa4f44e160f91b2a8871c79b4f4315255afde2870dbe542eab5a34266c8c1bcf  MDMS/includes/invoice_void_helper.php
+  M  38777ae2ae2f38318e5a0227a155b768cf13a7114e6e3b1fecf3912f8fd06cf7  MDMS/includes/returns_engine.php
+  M  bc448889a7961692786d3015726ecadac18b3bd4db1327f0720086ee244171b8  MDMS/includes/settings_helpers.php
+  M  9ad11bc71f766b05715781f221c46c95b5057bed96f37b6baa1f94cc8a3814e2  MDMS/layout/navbar.php
+  M  d971e679de2a5b9676e20549901f3f8bffc219efbce9874b8baaeb6cd92da386  MDMS/modules/fleet/api_get_pending_invoices.php
+  M  c9330c5f6ee834bcc7b29e337b273f60913ea74d2a1f3b18f4aa22c8fba8c125  MDMS/modules/fleet/manifest_builder.php
+  M  f00cf336d4222d3671c55f7ba22cc1de514aa7a30e003ab433c0e883c3294b53  MDMS/modules/inventory/transfer_form.php
+  M  35d7745f6e3377d4a9c4ff9885e3cc03ddacbe68a7add05de8ead3f45444986a  MDMS/modules/inventory/transfer_list.php
+  M  fe18b8599441401284f2b119e8f540c266d097579062e0ea6b2806810d073a12  MDMS/modules/inventory/warehouses.php
+  M  cf05568b99220daca1fca61dd047b1530eb6831eb6b03a31d163ca605ac7a4d1  MDMS/modules/purchases/po_save.php
+  M  41d4b6430189274417ef72a545c355fc33e0509caad5008ea009a3becd6e6688  MDMS/modules/roles/index.php
+  M  ed69c5bb38630b4b05ad09eed840c25845135015ea5e17b688861b0d9bcc8d60  MDMS/modules/sales/invoice_print.php
+  M  246cdcce2cc7a1e9be7cc5569360d8dfdf8fe813141d762a693514c6f73e7f23  MDMS/modules/sales/invoice_view.php
+  M  4bfb29e474c88f5015707ecb52cffbafe1cfaedd6f8ff27abbdf437d230348a0  MDMS/modules/sales/sales_order_save.php
+  M  22a842a081e12e331284b26b0b03f6f3f1fa42cb232b33e5217b4f7bd3cb6118  MDMS/regression_suite/orphans.sql
+  M  92a8ba9529e93e098110b349343f5e4a123936f9b2e314699ba8563ae39ad9db  MDMS/regression_suite/v13_flow_tests.py
+  M  2d75e6c0f9a17d0b4cdc0bc3691f65a981cadec4d8cd59590bbafcf24f002a8b  MDMS/tests/check_flags.php
+
+NEW (10)
+  A  688bd4cc7975f4fb07f2bcb0c11519be5f7db87faadcfe210ac4bdd34f8eb309  MDMS/database/remediation_v20.sql
+  A  023116bb306d7bfd75e7dfd18b8aa5642ea2cd8866d4be79b3262f55118e1bf8  MDMS/includes/gate_pass_engine.php
+  A  a4b38dfb72e5944e9a9eedc5ef88b0a109ea1474941dc5afd93079f79f34923e  MDMS/includes/invoice_print_render.php
+  A  4b0d45f91571d9144602411e07ea3caa75cc4a9f0f6840d714ad914f2f254208  MDMS/modules/inventory/gate_pass_action.php
+  A  7d1aef159dacc201a8264fac9b36a5cd836d9b450cd619620b32dab4161b0d2c  MDMS/modules/inventory/gate_pass_new.php
+  A  f040d21c2ee083075ecc82342a3aa46d5d776a8a29baeae57437b91611b9953b  MDMS/modules/inventory/gate_pass_print.php
+  A  ea9ab38e0b812ea7a22a3e40432e477c098ff52ccd4df0d9a9862d74903e345b  MDMS/modules/inventory/gate_pass_view.php
+  A  8c60989165151bbda86c1c3b558cc2bbf2ff2ed26476af72eb6ac5d8643ae4cd  MDMS/modules/inventory/gate_passes.php
+  A  6af929618c80c1bfcd02e3e247de9acff671f66c17758b8f2f155a5374bc2d81  MDMS/modules/inventory/transfer_print.php
+  A  f71cf4d5ee71b718a796fb6304b0821a076ef9596c3067b9ecfc3baa68d9a08c  MDMS/modules/inventory/warehouse_valuation.php

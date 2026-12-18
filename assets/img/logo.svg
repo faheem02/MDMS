@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Banam Khata">
+  <title>Banam Khata</title>
+  <g fill="none" stroke-linejoin="round" stroke-width="6">
+    <!-- gold hexagon -->
+    <polygon points="25,15 39.72,23.5 39.72,40.5 25,49 10.28,40.5 10.28,23.5" stroke="#A07302"/>
+    <!-- obsidian hexagon (passes over the gold one at the lower crossing) -->
+    <polygon points="39,15 53.72,23.5 53.72,40.5 39,49 24.28,40.5 24.28,23.5" stroke="#121212"/>
+    <!-- interlock: gold passes over obsidian at the upper crossing -->
+    <path d="M27.15,16.24 L36.85,21.84" stroke="#FFFFFF" stroke-width="10" stroke-linecap="butt"/>
+    <path d="M26.98,16.14 L37.02,21.94" stroke="#A07302" stroke-linecap="butt"/>
+  </g>
+</svg>

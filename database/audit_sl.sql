@@ -1,0 +1,1 @@
+DESCRIBE stock_ledger;
